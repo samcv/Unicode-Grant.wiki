@@ -1,3 +1,23 @@
+### Key
+
+  + NameofFile.txt *N/A-to-Perl6*
+
+    + The name of the file as seen at URL
+
+    + Will show *N/A-to-Perl6* if its contents are not needed as a **data source** or as a **test source**.
+
+  + TASK: Task-name-here
+
+    + The name of the task that this data file is associated with for this Grant's work.
+
+  + Perl6-TEST-STATUS: N/A
+
+    + shows status of a **test data** document being implemented in Perl 6
+
+  + UniProp_DATA: *Property_Name*
+
+    + Shows what properties are included in a **source data** document.
+
 Contains a Directory listing and overview of Unicode Data files
 ===============================================================
 
@@ -20,7 +40,7 @@ List of Canonical Aliases
 
   + ArabicShaping.txt
 
-    + Uniprop_DATA: Joining_Type Joining_Group
+    + UniProp_DATA: `Joining_Type` <`Joining_Group`
 
     + “*This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*”
 
@@ -28,7 +48,7 @@ List of Canonical Aliases
 
     + GraphemeBreakProperty.txt
 
-      + UniProp_DATA: Grapheme_Cluster_Break
+      + UniProp_DATA: `Grapheme_Cluster_Break`
 
       + One of the most important properties. Almost exclusively defines how we break up codepoints into graphemes.
 
@@ -40,9 +60,9 @@ List of Canonical Aliases
 
     + GraphemeBreakTest.txt
 
-      + Important test for checking how Graphemes breakup
+    + Perl6-TEST-STATUS: [X] [Merged. ROAST_TESTING](Home#roast-new-version-of-graphemebreaktestt)
 
-      + [X] [Merged. ROAST_TESTING](#roast-new-version-of-graphemebreaktestt)
+      + Important test for checking how Graphemes breakup
 
         + check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
 
@@ -50,15 +70,21 @@ List of Canonical Aliases
 
     + LineBreakTest.txt
 
+      + Perl6-TEST-STATUS: N/A
+
+      + Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
+
     + SentenceBreakProperty.txt
 
-    + SentenceBreakTest.html
+      + UniProp_DATA: `Sentence_Break`
 
-    + SentenceBreakTest.txt
+    + SentenceBreakTest.html N/A-to-Perl6
 
-      + UniProp_TEST: `Sentence_Break`
+    + SentenceBreakTest.txt N/A-to-Perl6
 
-      + Perl6-STATUS: N/A
+      + Perl6-TEST-STATUS: N/A
+
+      + Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
 
     + WordBreakProperty.txt
 
@@ -105,7 +131,7 @@ Mirroring
 
     + This file is a supplement to the UnicodeData file. It provides a case folding mapping generated from the Unicode Character Database. If all characters are mapped according to the full mapping below, then case differences (according to UnicodeData.txt and SpecialCasing.txt) are eliminated.
 
-  + CJKRadicals.txt
+  + CJKRadicals.txt [TR](http://www.unicode.org/reports/tr38/)
 
   + CompositionExclusions.txt
 
@@ -177,63 +203,7 @@ Mirroring
 
   + PropList.txt
 
-    + Uniprop_DATA
-
-      + White_Space
-
-      + Bidi_Control
-
-      + Join_Control
-
-      + Dash
-
-      + Hyphen
-
-      + Quotation_Mark
-
-      + Terminal_Punctuation
-
-      + Other_Math
-
-      + Hex_Digit
-
-      + ASCII_Hex_Digit
-
-      + Other_Alphabetic
-
-      + Ideographic
-
-      + Diacritic
-
-      + Extender
-
-      + Other_Lowercase
-
-      + Other_Uppercase
-
-      + Noncharacter_Code_Point
-
-      + Other_Grapheme_Extend
-
-      + IDS_Binary_Operator
-
-      + IDS_Trinary_Operator
-
-      + Radical
-
-      + Unified_Ideograph
-
-      + Other_Default_Ignorable_Code_Point
-
-      + Deprecated
-
-      + Soft_Dotted
-
-      + Logical_Order_Exception
-
-      + Other_ID_Start
-
-      + Other_ID_Continue
+    + Uniprop_DATA: `White_Space` `Bidi_Control` `Join_Control` `Dash` `Hyphen` `Quotation_Mark` `Terminal_Punctuation` `Other_Math` `Hex_Digit` `ASCII_Hex_Digit` `Other_Alphabetic` `Ideographic` `Diacritic` `Extender` `Other_Lowercase` `Other_Uppercase` `Noncharacter_Code_Point` `Other_Grapheme_Extend` `IDS_Binary_Operator` `IDS_Trinary_Operator` `Radical` `Unified_Ideograph` `Other_Default_Ignorable_Code_Point` `Deprecated` `Soft_Dotted` `Logical_Order_Exception` `Other_ID_Start` `Other_ID_Continue`
 
   + ReadMe.txt
 
@@ -255,6 +225,12 @@ Mirroring
 
   + Unihan.zip
 
-  + USourceData.txt
+  + USourceData.txt N/A-to-Perl6
 
-  + USourceGlyphs.pdf
+    + Data on submitted CJK ideographs submitted to the Unicode organization
+
+    + N/A-to-Perl6, this is distributed to allow greater distribution of proposed additions to the CJK ideograph extensions
+
+  + USourceGlyphs.pdf N/A-to-Perl6
+
+    + See item above, this just contains pictures of the proposed CJK Ideographs
