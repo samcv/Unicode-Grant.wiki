@@ -8,7 +8,7 @@ List of Canonical Aliases
 
     + Alias names of Unicode property *names* to other canonical property names.
 
-We need this because Perl 6 should accept any canonical property name alias Aside: can/should be case insensitive and nonsensitive to underscores *graphemeclusterbreak* should be work for *Grapheme_Cluster_Break*
+    + We need this because Perl 6 should accept any canonical property name alias Aside: can/should be case insensitive and nonsensitive to underscores *graphemeclusterbreak* should be work for *Grapheme_Cluster_Break*
 
     + **NOT** guaranteed to be unique and several property aliases are also unrelated property values
 
