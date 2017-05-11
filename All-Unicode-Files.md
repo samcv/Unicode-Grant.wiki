@@ -4,254 +4,254 @@ Contains a Directory listing and overview of Unicode Data files
 List of Canonical Aliases
 -------------------------
 
-  * PropertyAliases.txt
+  + PropertyAliases.txt
 
-    * Alias names of Unicode property *names* to other canonical property names.
+    + Alias names of Unicode property *names* to other canonical property names.
 
 We need this because Perl 6 should accept any canonical property name alias Aside: can/should be case insensitive and nonsensitive to underscores *graphemeclusterbreak* should be work for *Grapheme_Cluster_Break*
 
-    * **NOT** guaranteed to be unique and several property aliases are also unrelated property values
+    + **NOT** guaranteed to be unique and several property aliases are also unrelated property values
 
-  * PropertyValueAliases.txt
+  + PropertyValueAliases.txt
 
-    * Similar to Property name aliases (see item above), except this is for property **values**. They should be interchangable as well.
+    + Similar to Property name aliases (see item above), except this is for property **values**. They should be interchangable as well.
 
-  * NameAliases.txt
+  + NameAliases.txt
 
 something else
 --------------
 
-  * ArabicShaping.txt
+  + ArabicShaping.txt
 
-    * *This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*
+    + *This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*
 
-  * auxiliary/
+  + auxiliary/
 
-    * GraphemeBreakProperty.txt
+    + GraphemeBreakProperty.txt
 
-      * One of the most important properties. Almost exclusively defines how we break up codepoints into graphemes.
+      + One of the most important properties. Almost exclusively defines how we break up codepoints into graphemes.
 
-    * GraphemeBreakTest.html
+    + GraphemeBreakTest.html
 
-      * TASK: [GraphemeClusterBreak](GraphemeClusterBreak)
+      + TASK: [GraphemeClusterBreak](GraphemeClusterBreak)
 
-      * Has a table which shows a matrix of how GCB properties interact with each other. [9.0 Online](http://www.unicode.org/Public/9.0.0/ucd/auxiliary/GraphemeBreakTest.html)
+      + Has a table which shows a matrix of how GCB properties interact with each other. [9.0 Online](http://www.unicode.org/Public/9.0.0/ucd/auxiliary/GraphemeBreakTest.html)
 
-    * GraphemeBreakTest.txt
+    + GraphemeBreakTest.txt
 
-      * Important test for checking how Graphemes breakup
+      + Important test for checking how Graphemes breakup
 
-      * [X] ROAST_TESTING check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
+      + [X] ROAST_TESTING check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
 
-    * LineBreakTest.html
+    + LineBreakTest.html
 
-    * LineBreakTest.txt
+    + LineBreakTest.txt
 
-    * SentenceBreakProperty.txt
+    + SentenceBreakProperty.txt
 
-    * SentenceBreakTest.html
+    + SentenceBreakTest.html
 
-    * SentenceBreakTest.txt
+    + SentenceBreakTest.txt
 
-      * UniProp_TEST: `Sentence_Break`
+      + UniProp_TEST: `Sentence_Break`
 
-      * Perl6-STATUS: N/A
+      + Perl6-STATUS: N/A
 
-    * WordBreakProperty.txt
+    + WordBreakProperty.txt
 
-      * UniProp_DATA: `Word_Break`
+      + UniProp_DATA: `Word_Break`
 
-    * WordBreakTest.html
+    + WordBreakTest.html
 
-    * WordBreakTest.txt
+    + WordBreakTest.txt
 
 Mirroring
 =========
 
-  * BidiMirroring.txt
+  + BidiMirroring.txt
 
-    * UniProp: `Bidi_Paired_Bracket` `Bidi_Mirroring_Glyph`
+    + UniProp: `Bidi_Paired_Bracket` `Bidi_Mirroring_Glyph`
 
-    * Glyphs which should be mirrored and their mirrored counterparts (when switching from LTR or RTL text)
+    + Glyphs which should be mirrored and their mirrored counterparts (when switching from LTR or RTL text)
 
-    * Also includes a list of codepoints which have no mirrored pair, but should be mirrored (by flipping).
+    + Also includes a list of codepoints which have no mirrored pair, but should be mirrored (by flipping).
 
-  * BidiBrackets.txt #Data
+  + BidiBrackets.txt #Data
 
-    * UniProp: `Bidi_Paired_Bracket_Type`
+    + UniProp: `Bidi_Paired_Bracket_Type`
 
-    * Subset of BidiMirroringGlyph. And only includes brackets.
+    + Subset of BidiMirroringGlyph. And only includes brackets.
 
-    * **Note** does not include matched quotation marks.
+    + **Note** does not include matched quotation marks.
 
-  * BidiCharacterTest.txt #N/A
+  + BidiCharacterTest.txt #N/A
 
-    * *This file provides a conformance test for implementations of the Unicode Bidirectional Algorithm, specified in UAX \#9: Unicode. Bidirectional Algorithm, at http://www.unicode.org/reports/tr9/*
+    + *This file provides a conformance test for implementations of the Unicode Bidirectional Algorithm, specified in UAX \#9: Unicode. Bidirectional Algorithm, at http://www.unicode.org/reports/tr9/*
 
-    * Focuses on reordering of text from a single line
+    + Focuses on reordering of text from a single line
 
-  * BidiTest.txt #N/A
+  + BidiTest.txt #N/A
 
-    * Tests conformance to Unicode BA focusing on more than a single line
+    + Tests conformance to Unicode BA focusing on more than a single line
 
-  * Blocks.txt
+  + Blocks.txt
 
-    * Data: Block
+    + Data: Block
 
-  * CaseFolding.txt
+  + CaseFolding.txt
 
-    * This file is a supplement to the UnicodeData file. It provides a case folding mapping generated from the Unicode Character Database. If all characters are mapped according to the full mapping below, then case differences (according to UnicodeData.txt and SpecialCasing.txt) are eliminated.
+    + This file is a supplement to the UnicodeData file. It provides a case folding mapping generated from the Unicode Character Database. If all characters are mapped according to the full mapping below, then case differences (according to UnicodeData.txt and SpecialCasing.txt) are eliminated.
 
-  * CJKRadicals.txt
+  + CJKRadicals.txt
 
-  * CompositionExclusions.txt
+  + CompositionExclusions.txt
 
-  * DerivedAge.txt
+  + DerivedAge.txt
 
-  * DerivedCoreProperties.txt
+  + DerivedCoreProperties.txt
 
-  * DerivedNormalizationProps.txt
+  + DerivedNormalizationProps.txt
 
-  * EastAsianWidth.txt
+  + EastAsianWidth.txt
 
-  * EmojiSources.txt
+  + EmojiSources.txt
 
-    * Shift-JIS Encoding
+    + Shift-JIS Encoding
 
-    * This file provides mappings between Unicode code points and sequences on one hand and Shift-JIS codes for cell phone carrier symbols on the other hand.
+    + This file provides mappings between Unicode code points and sequences on one hand and Shift-JIS codes for cell phone carrier symbols on the other hand.
 
-  * extracted
+  + extracted
 
-    * DerivedBidiClass.txt
+    + DerivedBidiClass.txt
 
-    * DerivedBinaryProperties.txt
+    + DerivedBinaryProperties.txt
 
-    * DerivedCombiningClass.txt
+    + DerivedCombiningClass.txt
 
-    * DerivedDecompositionType.txt
+    + DerivedDecompositionType.txt
 
-    * DerivedEastAsianWidth.txt
+    + DerivedEastAsianWidth.txt
 
-    * DerivedGeneralCategory.txt
+    + DerivedGeneralCategory.txt
 
-    * DerivedJoiningGroup.txt
+    + DerivedJoiningGroup.txt
 
-    * DerivedJoiningType.txt
+    + DerivedJoiningType.txt
 
-    * DerivedLineBreak.txt
+    + DerivedLineBreak.txt
 
-    * DerivedNumericType.txt
+    + DerivedNumericType.txt
 
-    * DerivedNumericValues.txt
+    + DerivedNumericValues.txt
 
-  * HangulSyllableType.txt
+  + HangulSyllableType.txt
 
-  * Index.txt
+  + Index.txt
 
-  * IndicPositionalCategory.txt
+  + IndicPositionalCategory.txt
 
-  * IndicSyllabicCategory.txt
+  + IndicSyllabicCategory.txt
 
-  * Jamo.txt
+  + Jamo.txt
 
-    * Data: Jamo_Short_Name
+    + Data: Jamo_Short_Name
 
-  * LineBreak.txt
+  + LineBreak.txt
 
-    * Data: Line_Break
+    + Data: Line_Break
 
-  * NamedSequencesProv.txt
+  + NamedSequencesProv.txt
 
-  * NamedSequences.txt
+  + NamedSequences.txt
 
-  * NamesList.html
+  + NamesList.html
 
-  * NamesList.txt
+  + NamesList.txt
 
-  * NormalizationCorrections.txt
+  + NormalizationCorrections.txt
 
-  * NormalizationTest.txt
+  + NormalizationTest.txt
 
-  * PropList.txt
+  + PropList.txt
 
-    * Uniprop_DATA
+    + Uniprop_DATA
 
-      * White_Space
+      + White_Space
 
-      * Bidi_Control
+      + Bidi_Control
 
-      * Join_Control
+      + Join_Control
 
-      * Dash
+      + Dash
 
-      * Hyphen
+      + Hyphen
 
-      * Quotation_Mark
+      + Quotation_Mark
 
-      * Terminal_Punctuation
+      + Terminal_Punctuation
 
-      * Other_Math
+      + Other_Math
 
-      * Hex_Digit
+      + Hex_Digit
 
-      * ASCII_Hex_Digit
+      + ASCII_Hex_Digit
 
-      * Other_Alphabetic
+      + Other_Alphabetic
 
-      * Ideographic
+      + Ideographic
 
-      * Diacritic
+      + Diacritic
 
-      * Extender
+      + Extender
 
-      * Other_Lowercase
+      + Other_Lowercase
 
-      * Other_Uppercase
+      + Other_Uppercase
 
-      * Noncharacter_Code_Point
+      + Noncharacter_Code_Point
 
-      * Other_Grapheme_Extend
+      + Other_Grapheme_Extend
 
-      * IDS_Binary_Operator
+      + IDS_Binary_Operator
 
-      * IDS_Trinary_Operator
+      + IDS_Trinary_Operator
 
-      * Radical
+      + Radical
 
-      * Unified_Ideograph
+      + Unified_Ideograph
 
-      * Other_Default_Ignorable_Code_Point
+      + Other_Default_Ignorable_Code_Point
 
-      * Deprecated
+      + Deprecated
 
-      * Soft_Dotted
+      + Soft_Dotted
 
-      * Logical_Order_Exception
+      + Logical_Order_Exception
 
-      * Other_ID_Start
+      + Other_ID_Start
 
-      * Other_ID_Continue
+      + Other_ID_Continue
 
-  * ReadMe.txt
+  + ReadMe.txt
 
-  * ScriptExtensions.txt
+  + ScriptExtensions.txt
 
-  * Scripts.txt
+  + Scripts.txt
 
-  * SpecialCasing.txt
+  + SpecialCasing.txt
 
-  * StandardizedVariants.html
+  + StandardizedVariants.html
 
-  * StandardizedVariants.txt
+  + StandardizedVariants.txt
 
-  * TangutSources.txt
+  + TangutSources.txt
 
-  * UCD.zip
+  + UCD.zip
 
-  * UnicodeData.txt
+  + UnicodeData.txt
 
-  * Unihan.zip
+  + Unihan.zip
 
-  * USourceData.txt
+  + USourceData.txt
 
-  * USourceGlyphs.pdf
+  + USourceGlyphs.pdf
