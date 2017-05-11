@@ -18,16 +18,17 @@ List of Canonical Aliases
 
   + NameAliases.txt
 
-something else
---------------
-
   + ArabicShaping.txt
 
-    + *This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*
+    + Uniprop_DATA: Joining_Type Joining_Group
+
+    + “*This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*”
 
   + auxiliary/
 
     + GraphemeBreakProperty.txt
+
+      + UniProp_DATA: Grapheme_Cluster_Break
 
       + One of the most important properties. Almost exclusively defines how we break up codepoints into graphemes.
 
@@ -41,7 +42,9 @@ something else
 
       + Important test for checking how Graphemes breakup
 
-      + [X] ROAST_TESTING check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
+      + [X] [Merged. ROAST_TESTING](#roast-new-version-of-graphemebreaktestt)
+
+        + check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
 
     + LineBreakTest.html
 

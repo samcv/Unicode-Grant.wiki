@@ -18,4 +18,4 @@ This new test uses a grammar to parse the file and generally is much more robust
 
 Running the parse class generates an array of arrays where the index of the outer array indicates which
 
-[[10084, 776], [9757]] would indicate the 0th grapheme is made up of cp's 10084 and 776 and the 1st grapheme is made up cp 9757.
+`[[10084, 776], [9757]]` would indicate the 0th grapheme is made up of cp's 10084 and 776 and the 1st grapheme is made up cp 9757.
