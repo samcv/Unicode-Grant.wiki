@@ -1,1 +1,1 @@
-Welcome to the Unicode-Grant wiki!
+[All Unicode Files](/All Unicode Files)
