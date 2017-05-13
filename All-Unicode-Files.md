@@ -44,6 +44,9 @@ List of Canonical Aliases
 
     + “*This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*”
 
+auxiliary
+---------
+
   + auxiliary/
 
     + GraphemeBreakProperty.txt
@@ -74,9 +77,7 @@ List of Canonical Aliases
 
       + Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
 
-    + SentenceBreakProperty.txt
-
-      + UniProp_DATA: `Sentence_Break`
+    + SentenceBreakProperty.txt `Sentence_Break`
 
     + SentenceBreakTest.html N/A-to-Perl6
 
@@ -86,13 +87,13 @@ List of Canonical Aliases
 
       + Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
 
-    + WordBreakProperty.txt
+    + WordBreakProperty.txt `Word_Break`
 
-      + UniProp_DATA: `Word_Break`
+    + WordBreakTest.html NA
 
-    + WordBreakTest.html
+    + WordBreakTest.txt NA
 
-    + WordBreakTest.txt
+      + Perl6-TEST-STATUS: NA
 
 Mirroring
 =========
@@ -113,7 +114,7 @@ Mirroring
 
     + **Note** does not include matched quotation marks.
 
-  + BidiCharacterTest.txt #N/A
+  + BidiCharacterTest.txt N/A
 
     + *This file provides a conformance test for implementations of the Unicode Bidirectional Algorithm, specified in UAX \#9: Unicode. Bidirectional Algorithm, at http://www.unicode.org/reports/tr9/*
 
@@ -181,17 +182,15 @@ Mirroring
 
   + IndicSyllabicCategory.txt
 
-  + Jamo.txt
+  + Jamo.txt `Jamo_Short_Name`
 
-    + Data: Jamo_Short_Name
-
-  + LineBreak.txt
-
-    + Data: Line_Break
+  + LineBreak.txt `Line_Break`
 
   + NamedSequencesProv.txt
 
-  + NamedSequences.txt
+  + NamedSequences.txt SUPPORTED
+
+    + Names codepoint sequences which are like Name Aliases but are for multiple codepoints.
 
   + NamesList.html
 
@@ -207,9 +206,15 @@ Mirroring
 
   + ReadMe.txt
 
-  + ScriptExtensions.txt
+  + ScriptExtensions.txt `Script_Extensions` [TR](http://www.unicode.org/reports/tr24/#Assignment_ScriptX_Values)
 
-  + Scripts.txt
+    + **Status**: Unsupported
+
+    + Values are an unordered set for codepoints that have this property. Can be one or more of the many Scripts. As of Unicode 9.0 the number of items in the set from 1-17 different scripts. Most have 1 or 2 scripts (mode).
+
+  + Scripts.txt UniProp_DATA: `Script` [TR](http://www.unicode.org/reports/tr24/)
+
+    + The `Script` of the codepoint. This can only have one value unlike the `scx` property.
 
   + SpecialCasing.txt
 
