@@ -14,6 +14,10 @@
 
     + shows status of a **test data** document being implemented in Perl 6
 
+  + Perl6-TEST-STATUS: InProjectRepo
+
+    + Meaning that the test is done and in this repository
+
   + UniProp_DATA: *Property_Name*
 
     + Shows what properties are included in a **source data** document.
@@ -39,6 +43,8 @@ List of Canonical Aliases
   + NameAliases.txt
 
   + ArabicShaping.txt
+
+    + Perl6-TEST-STATUS: InProjectRepo
 
     + UniProp_DATA: `Joining_Type` <`Joining_Group`
 
