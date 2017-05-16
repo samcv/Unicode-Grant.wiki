@@ -36,9 +36,13 @@ List of Canonical Aliases
 
     + **NOT** guaranteed to be unique and several property aliases are also unrelated property values
 
+    + Perl6-TEST-STATUS: [In Progress](https://github.com/samcv/Unicode-Grant/blob/master/t/PropertyAliases.t)
+
   + PropertyValueAliases.txt
 
     + Similar to Property name aliases (see item above), except this is for property **values**. They should be interchangable as well.
+
+    + Perl6-TEST-STATUS: [In Progress](https://github.com/samcv/Unicode-Grant/blob/master/t/PropertyValueAliases.t)
 
   + NameAliases.txt
 
