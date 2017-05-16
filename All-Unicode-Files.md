@@ -44,7 +44,7 @@ List of Canonical Aliases
 
   + ArabicShaping.txt
 
-    + Perl6-TEST-STATUS: InProjectRepo
+    + Perl6-TEST-STATUS: [InProjectRepo](https://github.com/samcv/Unicode-Grant/blob/master/t/ArabicShaping.t)
 
     + UniProp_DATA: `Joining_Type` <`Joining_Group`
 
@@ -115,6 +115,8 @@ Mirroring
   + BidiBrackets.txt #Data
 
     + UniProp: `Bidi_Paired_Bracket_Type`
+
+    + Perl6-TEST-STATUS: [Failing in this repo](https://github.com/samcv/Unicode-Grant/blob/master/t/BidiBrackets.t)
 
     + Subset of BidiMirroringGlyph. And only includes brackets.
 
