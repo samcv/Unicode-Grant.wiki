@@ -1,26 +1,26 @@
 ### Key
 
-  + NameofFile.txt *N/A-to-Perl6*
+  * NameofFile.txt *N/A-to-Perl6*
 
-    + The name of the file as seen at URL
+    * The name of the file as seen at URL
 
-    + Will show *N/A-to-Perl6* if its contents are not needed as a **data source** or as a **test source**.
+    * Will show *N/A-to-Perl6* if its contents are not needed as a **data source** or as a **test source**.
 
-  + TASK: Task-name-here
+  * TASK: Task-name-here
 
-    + The name of the task that this data file is associated with for this Grant's work.
+    * The name of the task that this data file is associated with for this Grant's work.
 
-  + Perl6-TEST-STATUS: N/A
+  * Perl6-TEST-STATUS: N/A
 
-    + shows status of a **test data** document being implemented in Perl 6
+    * shows status of a **test data** document being implemented in Perl 6
 
-  + Perl6-TEST-STATUS: InProjectRepo
+  * Perl6-TEST-STATUS: InProjectRepo
 
-    + Meaning that the test is done and in this repository
+    * Meaning that the test is done and in this repository
 
-  + UniProp_DATA: *Property_Name*
+  * UniProp_DATA: *Property_Name*
 
-    + Shows what properties are included in a **source data** document.
+    * Shows what properties are included in a **source data** document.
 
 Contains a Directory listing and overview of Unicode Data files
 ===============================================================
@@ -28,226 +28,226 @@ Contains a Directory listing and overview of Unicode Data files
 List of Canonical Aliases
 -------------------------
 
-  + PropertyAliases.txt
+  * PropertyAliases.txt
 
-    + Alias names of Unicode property *names* to other canonical property names.
+    * Alias names of Unicode property *names* to other canonical property names.
 
-    + We need this because Perl 6 should accept any canonical property name alias Aside: can/should be case insensitive and nonsensitive to underscores *graphemeclusterbreak* should be work for *Grapheme_Cluster_Break*
+    * We need this because Perl 6 should accept any canonical property name alias Aside: can/should be case insensitive and nonsensitive to underscores *graphemeclusterbreak* should be work for *Grapheme_Cluster_Break*
 
-    + **NOT** guaranteed to be unique and several property aliases are also unrelated property values
+    * **NOT** guaranteed to be unique and several property aliases are also unrelated property values
 
-    + Perl6-TEST-STATUS: [In Progress](https://github.com/samcv/Unicode-Grant/blob/master/t/PropertyAliases.t)
+    * Perl6-TEST-STATUS: [In Progress](https://github.com/samcv/Unicode-Grant/blob/master/t/PropertyAliases.t)
 
-  + PropertyValueAliases.txt
+  * PropertyValueAliases.txt
 
-    + Similar to Property name aliases (see item above), except this is for property **values**. They should be interchangable as well.
+    * Similar to Property name aliases (see item above), except this is for property **values**. They should be interchangable as well.
 
-    + Perl6-TEST-STATUS: [In Progress](https://github.com/samcv/Unicode-Grant/blob/master/t/PropertyValueAliases.t)
+    * Perl6-TEST-STATUS: [In Progress](https://github.com/samcv/Unicode-Grant/blob/master/t/PropertyValueAliases.t)
 
-  + NameAliases.txt
+  * NameAliases.txt
 
-  + ArabicShaping.txt
+  * ArabicShaping.txt
 
-    + Perl6-TEST-STATUS: [InProjectRepo](https://github.com/samcv/Unicode-Grant/blob/master/t/ArabicShaping.t)
+    * Perl6-TEST-STATUS: [InProjectRepo](https://github.com/samcv/Unicode-Grant/blob/master/t/ArabicShaping.t)
 
-    + UniProp_DATA: `Joining_Type` <`Joining_Group`
+    * UniProp_DATA: `Joining_Type` <`Joining_Group`
 
-    + “*This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*”
+    * “*This file defines the Joining_Type and Joining_Group property values for Arabic, Syriac, N'Ko, Mandaic, and Manichaean positional shaping, repeating in machine readable form the information exemplified in Tables 9-3, 9-8, 9-9, 9-10, 9-14, 9-15, 9-16, 9-19, 9-20, 10-4, 10-5, 10-6, 10-7, and 19-5 of The Unicode Standard core specification. This file also defines Joining_Type values for Mongolian, Phags-pa, and Psalter Pahlavi positional shaping, which are not listed in tables in the standard.*”
 
 auxiliary
 ---------
 
-  + auxiliary/
+  * auxiliary/
 
-    + GraphemeBreakProperty.txt
+    * GraphemeBreakProperty.txt
 
-      + UniProp_DATA: `Grapheme_Cluster_Break`
+      * UniProp_DATA: `Grapheme_Cluster_Break`
 
-      + One of the most important properties. Almost exclusively defines how we break up codepoints into graphemes.
+      * One of the most important properties. Almost exclusively defines how we break up codepoints into graphemes.
 
-    + GraphemeBreakTest.html
+    * GraphemeBreakTest.html
 
-      + TASK: [GraphemeClusterBreak](GraphemeClusterBreak)
+      * TASK: [GraphemeClusterBreak](GraphemeClusterBreak)
 
-      + Has a table which shows a matrix of how GCB properties interact with each other. [9.0 Online](http://www.unicode.org/Public/9.0.0/ucd/auxiliary/GraphemeBreakTest.html)
+      * Has a table which shows a matrix of how GCB properties interact with each other. [9.0 Online](http://www.unicode.org/Public/9.0.0/ucd/auxiliary/GraphemeBreakTest.html)
 
-    + GraphemeBreakTest.txt
+    * GraphemeBreakTest.txt
 
-    + Perl6-TEST-STATUS: [X] [Merged. ROAST_TESTING](Home#roast-new-version-of-graphemebreaktestt)
+    * Perl6-TEST-STATUS: [X] [Merged. ROAST_TESTING](Home#roast-new-version-of-graphemebreaktestt)
 
-      + Important test for checking how Graphemes breakup
+      * Important test for checking how Graphemes breakup
 
-        + check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
+        * check breaking them up arbitrarily. I.E. instead of just checking on the total numbers, check when you .substr them
 
-    + LineBreakTest.html
+    * LineBreakTest.html
 
-    + LineBreakTest.txt
+    * LineBreakTest.txt
 
-      + Perl6-TEST-STATUS: N/A
+      * Perl6-TEST-STATUS: N/A
 
-      + Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
+      * Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
 
-    + SentenceBreakProperty.txt `Sentence_Break`
+    * SentenceBreakProperty.txt `Sentence_Break`
 
-    + SentenceBreakTest.html N/A-to-Perl6
+    * SentenceBreakTest.html N/A-to-Perl6
 
-    + SentenceBreakTest.txt N/A-to-Perl6
+    * SentenceBreakTest.txt N/A-to-Perl6
 
-      + Perl6-TEST-STATUS: N/A
+      * Perl6-TEST-STATUS: N/A
 
-      + Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
+      * Perl 6 has access to the Sentence_Break property, but the test is not needed because we don't break up text by sentences in Perl 6.
 
-    + WordBreakProperty.txt `Word_Break`
+    * WordBreakProperty.txt `Word_Break`
 
-    + WordBreakTest.html NA
+    * WordBreakTest.html NA
 
-    + WordBreakTest.txt NA
+    * WordBreakTest.txt NA
 
-      + Perl6-TEST-STATUS: NA
+      * Perl6-TEST-STATUS: NA
 
 Mirroring
 =========
 
-  + BidiMirroring.txt
+  * BidiMirroring.txt
 
-    + UniProp: `Bidi_Paired_Bracket` `Bidi_Mirroring_Glyph`
+    * UniProp: `Bidi_Paired_Bracket` `Bidi_Mirroring_Glyph`
 
-    + Glyphs which should be mirrored and their mirrored counterparts (when switching from LTR or RTL text)
+    * Glyphs which should be mirrored and their mirrored counterparts (when switching from LTR or RTL text)
 
-    + Also includes a list of codepoints which have no mirrored pair, but should be mirrored (by flipping).
+    * Also includes a list of codepoints which have no mirrored pair, but should be mirrored (by flipping).
 
-  + BidiBrackets.txt #Data
+  * BidiBrackets.txt #Data
 
-    + UniProp: `Bidi_Paired_Bracket_Type`
+    * UniProp: `Bidi_Paired_Bracket_Type`
 
-    + Perl6-TEST-STATUS: [Failing in this repo](https://github.com/samcv/Unicode-Grant/blob/master/t/BidiBrackets.t)
+    * Perl6-TEST-STATUS: [Failing in this repo](https://github.com/samcv/Unicode-Grant/blob/master/t/BidiBrackets.t)
 
-    + Subset of BidiMirroringGlyph. And only includes brackets.
+    * Subset of BidiMirroringGlyph. And only includes brackets.
 
-    + **Note** does not include matched quotation marks.
+    * **Note** does not include matched quotation marks.
 
-  + BidiCharacterTest.txt N/A
+  * BidiCharacterTest.txt N/A
 
-    + *This file provides a conformance test for implementations of the Unicode Bidirectional Algorithm, specified in UAX \#9: Unicode. Bidirectional Algorithm, at http://www.unicode.org/reports/tr9/*
+    * *This file provides a conformance test for implementations of the Unicode Bidirectional Algorithm, specified in UAX \#9: Unicode. Bidirectional Algorithm, at http://www.unicode.org/reports/tr9/*
 
-    + Focuses on reordering of text from a single line
+    * Focuses on reordering of text from a single line
 
-  + BidiTest.txt #N/A
+  * BidiTest.txt #N/A
 
-    + Tests conformance to Unicode BA focusing on more than a single line
+    * Tests conformance to Unicode BA focusing on more than a single line
 
-  + Blocks.txt
+  * Blocks.txt
 
-    + Data: Block
+    * Data: Block
 
-  + CaseFolding.txt
+  * CaseFolding.txt
 
-    + This file is a supplement to the UnicodeData file. It provides a case folding mapping generated from the Unicode Character Database. If all characters are mapped according to the full mapping below, then case differences (according to UnicodeData.txt and SpecialCasing.txt) are eliminated.
+    * This file is a supplement to the UnicodeData file. It provides a case folding mapping generated from the Unicode Character Database. If all characters are mapped according to the full mapping below, then case differences (according to UnicodeData.txt and SpecialCasing.txt) are eliminated.
 
-  + CJKRadicals.txt [TR](http://www.unicode.org/reports/tr38/)
+  * CJKRadicals.txt [TR](http://www.unicode.org/reports/tr38/)
 
-  + CompositionExclusions.txt
+  * CompositionExclusions.txt
 
-  + DerivedAge.txt
+  * DerivedAge.txt
 
-  + DerivedCoreProperties.txt
+  * DerivedCoreProperties.txt
 
-  + DerivedNormalizationProps.txt
+  * DerivedNormalizationProps.txt
 
-  + EastAsianWidth.txt
+  * EastAsianWidth.txt
 
-  + EmojiSources.txt
+  * EmojiSources.txt
 
-    + Shift-JIS Encoding
+    * Shift-JIS Encoding
 
-    + This file provides mappings between Unicode code points and sequences on one hand and Shift-JIS codes for cell phone carrier symbols on the other hand.
+    * This file provides mappings between Unicode code points and sequences on one hand and Shift-JIS codes for cell phone carrier symbols on the other hand.
 
-  + extracted
+  * extracted
 
-    + DerivedBidiClass.txt
+    * DerivedBidiClass.txt
 
-    + DerivedBinaryProperties.txt
+    * DerivedBinaryProperties.txt
 
-    + DerivedCombiningClass.txt
+    * DerivedCombiningClass.txt
 
-    + DerivedDecompositionType.txt
+    * DerivedDecompositionType.txt
 
-    + DerivedEastAsianWidth.txt
+    * DerivedEastAsianWidth.txt
 
-    + DerivedGeneralCategory.txt
+    * DerivedGeneralCategory.txt
 
-    + DerivedJoiningGroup.txt
+    * DerivedJoiningGroup.txt
 
-    + DerivedJoiningType.txt
+    * DerivedJoiningType.txt
 
-    + DerivedLineBreak.txt
+    * DerivedLineBreak.txt
 
-    + DerivedNumericType.txt
+    * DerivedNumericType.txt
 
-    + DerivedNumericValues.txt
+    * DerivedNumericValues.txt
 
-  + HangulSyllableType.txt
+  * HangulSyllableType.txt
 
-  + Index.txt
+  * Index.txt
 
-  + IndicPositionalCategory.txt
+  * IndicPositionalCategory.txt
 
-  + IndicSyllabicCategory.txt
+  * IndicSyllabicCategory.txt
 
-  + Jamo.txt `Jamo_Short_Name`
+  * Jamo.txt `Jamo_Short_Name`
 
-  + LineBreak.txt `Line_Break`
+  * LineBreak.txt `Line_Break`
 
-  + NamedSequencesProv.txt
+  * NamedSequencesProv.txt
 
-  + NamedSequences.txt SUPPORTED
+  * NamedSequences.txt SUPPORTED
 
-    + Names codepoint sequences which are like Name Aliases but are for multiple codepoints.
+    * Names codepoint sequences which are like Name Aliases but are for multiple codepoints.
 
-  + NamesList.html
+  * NamesList.html
 
-  + NamesList.txt
+  * NamesList.txt
 
-  + NormalizationCorrections.txt
+  * NormalizationCorrections.txt
 
-  + NormalizationTest.txt
+  * NormalizationTest.txt
 
-  + PropList.txt
+  * PropList.txt
 
-    + Uniprop_DATA: `White_Space` `Bidi_Control` `Join_Control` `Dash` `Hyphen` `Quotation_Mark` `Terminal_Punctuation` `Other_Math` `Hex_Digit` `ASCII_Hex_Digit` `Other_Alphabetic` `Ideographic` `Diacritic` `Extender` `Other_Lowercase` `Other_Uppercase` `Noncharacter_Code_Point` `Other_Grapheme_Extend` `IDS_Binary_Operator` `IDS_Trinary_Operator` `Radical` `Unified_Ideograph` `Other_Default_Ignorable_Code_Point` `Deprecated` `Soft_Dotted` `Logical_Order_Exception` `Other_ID_Start` `Other_ID_Continue`
+    * Uniprop_DATA: `White_Space` `Bidi_Control` `Join_Control` `Dash` `Hyphen` `Quotation_Mark` `Terminal_Punctuation` `Other_Math` `Hex_Digit` `ASCII_Hex_Digit` `Other_Alphabetic` `Ideographic` `Diacritic` `Extender` `Other_Lowercase` `Other_Uppercase` `Noncharacter_Code_Point` `Other_Grapheme_Extend` `IDS_Binary_Operator` `IDS_Trinary_Operator` `Radical` `Unified_Ideograph` `Other_Default_Ignorable_Code_Point` `Deprecated` `Soft_Dotted` `Logical_Order_Exception` `Other_ID_Start` `Other_ID_Continue`
 
-  + ReadMe.txt
+  * ReadMe.txt
 
-  + ScriptExtensions.txt `Script_Extensions` [TR](http://www.unicode.org/reports/tr24/#Assignment_ScriptX_Values)
+  * ScriptExtensions.txt `Script_Extensions` [TR](http://www.unicode.org/reports/tr24/#Assignment_ScriptX_Values)
 
-    + **Status**: Unsupported
+    * **Status**: Unsupported
 
-    + Values are an unordered set for codepoints that have this property. Can be one or more of the many Scripts. As of Unicode 9.0 the number of items in the set from 1-17 different scripts. Most have 1 or 2 scripts (mode).
+    * Values are an unordered set for codepoints that have this property. Can be one or more of the many Scripts. As of Unicode 9.0 the number of items in the set from 1-17 different scripts. Most have 1 or 2 scripts (mode).
 
-  + Scripts.txt UniProp_DATA: `Script` [TR](http://www.unicode.org/reports/tr24/)
+  * Scripts.txt UniProp_DATA: `Script` [TR](http://www.unicode.org/reports/tr24/)
 
-    + The `Script` of the codepoint. This can only have one value unlike the `scx` property.
+    * The `Script` of the codepoint. This can only have one value unlike the `scx` property.
 
-  + SpecialCasing.txt
+  * SpecialCasing.txt
 
-  + StandardizedVariants.html
+  * StandardizedVariants.html
 
-  + StandardizedVariants.txt
+  * StandardizedVariants.txt
 
-  + TangutSources.txt
+  * TangutSources.txt
 
-  + UCD.zip
+  * UCD.zip
 
-  + UnicodeData.txt
+  * UnicodeData.txt
 
-  + Unihan.zip
+  * Unihan.zip
 
-  + USourceData.txt N/A-to-Perl6
+  * USourceData.txt N/A-to-Perl6
 
-    + Data on submitted CJK ideographs submitted to the Unicode organization
+    * Data on submitted CJK ideographs submitted to the Unicode organization
 
-    + N/A-to-Perl6, this is distributed to allow greater distribution of proposed additions to the CJK ideograph extensions
+    * N/A-to-Perl6, this is distributed to allow greater distribution of proposed additions to the CJK ideograph extensions
 
-  + USourceGlyphs.pdf N/A-to-Perl6
+  * USourceGlyphs.pdf N/A-to-Perl6
 
-    + See item above, this just contains pictures of the proposed CJK Ideographs
+    * See item above, this just contains pictures of the proposed CJK Ideographs
